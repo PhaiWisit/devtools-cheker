@@ -12,25 +12,33 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
-      title: 'Dev Tools Checker',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueGrey),
-        useMaterial3: true,
-      ),
-      translations: AppTranslations(),
-      locale: _locale,
-      fallbackLocale: const Locale('en'),
-      initialRoute: AppPages.home,
-      getPages: AppPages.routes,
-      initialBinding: InitialBinding(),
-    );
-  }
+    return Obx(() {
+      final settings = Get.isRegistered<SettingsController>()
+          ? Get.find<SettingsController>()
+          : null;
+      final locale = settings?.locale ?? const Locale('en');
+      final themeMode = settings?.themeMode.value ?? ThemeMode.system;
 
-  Locale get _locale =>
-      Get.isRegistered<SettingsController>()
-          ? Get.find<SettingsController>().locale
-          : const Locale('en');
+      return GetMaterialApp(
+        title: 'Dev Tools Checker',
+        theme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueGrey, brightness: Brightness.light),
+          useMaterial3: true,
+        ),
+        darkTheme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueGrey, brightness: Brightness.dark),
+          useMaterial3: true,
+        ),
+        themeMode: themeMode,
+        translations: AppTranslations(),
+        locale: locale,
+        fallbackLocale: const Locale('en'),
+        initialRoute: AppPages.home,
+        getPages: AppPages.routes,
+        initialBinding: InitialBinding(),
+      );
+    });
+  }
 }
 
 class InitialBinding extends Bindings {

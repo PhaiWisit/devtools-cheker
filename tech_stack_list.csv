@@ -1,0 +1,101 @@
+ลำดับ,หมวดหมู่,เทคโนโลยี,คำสั่งตรวจสอบเวอร์ชัน (Command),คำอธิบาย
+1,Frontend,Angular,ng version หรือ ng v,เช็คเวอร์ชันของ Angular CLI
+2,Frontend,React,npm list react,เช็คเวอร์ชัน React ในโปรเจกต์ปัจจุบัน
+3,Frontend,Vue.js,vue --version,เช็คผ่าน Vue CLI
+4,Frontend,Next.js,npx next --version,เช็คเวอร์ชัน Next.js
+5,Frontend,Nuxt.js,npx nuxi --version,เช็คเวอร์ชันของ Nuxt CLI
+6,Frontend,Svelte,npm list svelte,เช็คผ่าน npm local package
+7,Frontend,Ember.js,ember -v,เช็คเวอร์ชัน Ember CLI
+8,Frontend,Gatsby,gatsby --version,เช็คเวอร์ชัน Gatsby CLI
+9,Frontend,Vite,npx vite --version,เช็คเวอร์ชัน Vite bundler
+10,Frontend,Webpack,npx webpack --version,เช็คเวอร์ชัน Webpack
+11,Frontend,Tailwind CSS,npx tailwindcss --version,เช็คเวอร์ชัน Tailwind CLI
+12,Frontend,Bootstrap,npm list bootstrap,ตรวจสอบผ่าน dependencies
+13,Frontend,Flutter,flutter --version,เช็คเวอร์ชัน Flutter SDK และ Dart
+14,Frontend,React Native,npx react-native --version,เช็คเวอร์ชัน RN CLI
+15,Frontend,Ionic,ionic --version,เช็คเวอร์ชัน Ionic CLI
+16,Frontend,Cordova,cordova --version,เช็คเวอร์ชัน Apache Cordova
+17,Frontend,Expo,npx expo -v,เช็คเวอร์ชัน Expo CLI (สำหรับ React Native)
+18,Frontend,TypeScript,tsc --version,เช็คเวอร์ชัน TypeScript Compiler
+19,Frontend,npm,npm --version,เช็ค Node Package Manager
+20,Frontend,Yarn,yarn --version,เช็ค Yarn Package Manager
+21,Backend,Node.js,node -v หรือ node --version,เช็คเวอร์ชัน Node.js runtime
+22,Backend,Deno,deno --version,เช็คเวอร์ชัน Deno runtime
+23,Backend,Bun,bun --version,เช็คเวอร์ชัน Bun runtime
+24,Backend,Python,python --version หรือ python3 -V,เช็คเวอร์ชัน Python
+25,Backend,Java,java -version,เช็คเวอร์ชัน Java Runtime Environment
+26,Backend,PHP,php -v,เช็คเวอร์ชัน PHP CLI
+27,Backend,Ruby,ruby -v,เช็คเวอร์ชัน Ruby
+28,Backend,Go,go version,เช็คเวอร์ชัน Go language
+29,Backend,Rust,rustc --version,เช็คเวอร์ชัน Rust Compiler
+30,Backend,Cargo,cargo --version,เช็ค Rust Package Manager
+31,Backend,.NET / C#,dotnet --version,เช็คเวอร์ชัน .NET SDK
+32,Backend,C++ (GCC),gcc --version,เช็คเวอร์ชัน GNU C/C++ Compiler
+33,Backend,C++ (Clang),clang --version,เช็คเวอร์ชัน LLVM Clang Compiler
+34,Backend,Perl,perl -v,เช็คเวอร์ชัน Perl
+35,Backend,Elixir,elixir -v,เช็คเวอร์ชัน Elixir
+36,Backend,Erlang,erl -version,เช็คเวอร์ชัน Erlang Emulator
+37,Backend,Haskell,ghc --version,เช็คเวอร์ชัน Glasgow Haskell Compiler
+38,Backend,Scala,scala -version,เช็คเวอร์ชัน Scala runner
+39,Backend,Kotlin,kotlin -version,เช็คเวอร์ชัน Kotlin compiler
+40,Backend,Spring Boot,spring --version,เช็คเวอร์ชัน Spring Boot CLI
+41,Database,PostgreSQL,psql --version,เช็คเวอร์ชัน psql client
+42,Database,MySQL,mysql --version,เช็คเวอร์ชัน MySQL client
+43,Database,MariaDB,mariadb --version,เช็คเวอร์ชัน MariaDB client
+44,Database,MongoDB,mongod --version,เช็คเวอร์ชัน MongoDB Server daemon
+45,Database,Redis,redis-cli --version,เช็คเวอร์ชัน Redis client
+46,Database,SQLite,sqlite3 --version,เช็คเวอร์ชัน SQLite
+47,Database,Firebase,firebase --version,เช็คเวอร์ชัน Firebase CLI
+48,Database,Supabase,supabase --version,เช็คเวอร์ชัน Supabase CLI
+49,Database,Cassandra,cqlsh --version,เช็คเวอร์ชัน Cassandra CLI
+50,Database,Oracle DB,sqlplus -v,เช็คเวอร์ชัน Oracle SQL*Plus
+51,Database,SQL Server,sqlcmd -?,เช็คเวอร์ชัน Microsoft SQL Server Tool
+52,Database,Neo4j,cypher-shell --version,เช็คเวอร์ชัน Graph DB client
+53,Database,Elasticsearch,elasticsearch --version,เช็คเวอร์ชัน Elasticsearch node
+54,Database,ArangoDB,arangosh --version,เช็คเวอร์ชัน ArangoDB shell
+55,Database,CouchDB,couchdb -V,เช็คเวอร์ชัน CouchDB
+56,Database,Memcached,memcached -V,เช็คเวอร์ชัน Memcached daemon
+57,Database,Prisma,npx prisma --version,เช็คเวอร์ชัน Prisma ORM
+58,Database,TypeORM,npx typeorm --version,เช็คเวอร์ชัน TypeORM CLI
+59,Database,Sequelize,npx sequelize --version,เช็คเวอร์ชัน Sequelize CLI
+60,Database,Mongoose,npm list mongoose,เช็คเวอร์ชันผ่าน npm
+61,Infra,Docker,docker --version,เช็คเวอร์ชัน Docker Engine
+62,Infra,Docker Compose,docker compose version,เช็คเวอร์ชัน Compose plugin
+63,Infra,Kubernetes,kubectl version --client,เช็คเวอร์ชัน kubectl
+64,Infra,Minikube,minikube version,เช็คเวอร์ชัน Local Kubernetes
+65,Infra,Helm,helm version,เช็คเวอร์ชัน Kubernetes Package Manager
+66,Infra,Terraform,terraform --version,เช็คเวอร์ชัน HashiCorp Terraform
+67,Infra,Ansible,ansible --version,เช็คเวอร์ชัน Ansible
+68,Infra,Chef,chef-client --version,เช็คเวอร์ชัน Chef
+69,Infra,Puppet,puppet --version,เช็คเวอร์ชัน Puppet
+70,Infra,Vagrant,vagrant --version,เช็คเวอร์ชัน Vagrant
+71,Infra,AWS CLI,aws --version,เช็คเวอร์ชัน Amazon Web Services CLI
+72,Infra,GCP CLI,gcloud --version,เช็คเวอร์ชัน Google Cloud CLI
+73,Infra,Azure CLI,az --version,เช็คเวอร์ชัน Microsoft Azure CLI
+74,Infra,Heroku,heroku --version,เช็คเวอร์ชัน Heroku CLI
+75,Infra,Vercel,vercel --version,เช็คเวอร์ชัน Vercel CLI
+76,Infra,Netlify,netlify --version,เช็คเวอร์ชัน Netlify CLI
+77,Infra,Nginx,nginx -v,เช็คเวอร์ชัน Nginx Web Server
+78,Infra,Apache,httpd -v หรือ apache2 -v,เช็คเวอร์ชัน Apache HTTP Server
+79,Infra,Git,git --version,เช็คเวอร์ชัน Version Control System
+80,Infra,GitHub CLI,gh --version,เช็คเวอร์ชัน GitHub command line
+81,AI,Ollama,ollama --version,เช็คเวอร์ชัน Local LLM Runner
+82,AI,OpenAI CLI,openai --version,เช็คเวอร์ชัน OpenAI API Tool
+83,AI,Hugging Face,huggingface-cli --version,เช็คเวอร์ชัน HF Hub CLI
+84,AI,MLflow,mlflow --version,เช็คเวอร์ชัน ML Lifecycle tool
+85,AI,DVC,dvc --version,เช็คเวอร์ชัน Data Version Control
+86,AI,Conda,conda --version,เช็คเวอร์ชัน Anaconda/Miniconda
+87,AI,Jupyter,jupyter --version,เช็คเวอร์ชัน Jupyter Notebook/Lab
+88,AI,Weights & Biases,wandb --version,เช็คเวอร์ชัน W&B MLOps Platform
+89,AI,LLM CLI,llm --version,เช็คเวอร์ชันเครื่องมือ LLM CLI
+90,AI,CUDA Toolkit,nvcc --version,เช็คเวอร์ชัน NVIDIA CUDA Compiler
+91,AI,PyTorch,"python -c ""import torch; print(torch.__version__)""",เช็คเวอร์ชัน PyTorch
+92,AI,TensorFlow,"python -c ""import tensorflow as tf; print(tf.__version__)""",เช็คเวอร์ชัน TensorFlow
+93,AI,Transformers,"python -c ""import transformers; print(transformers.__version__)""",เช็คเวอร์ชัน HF Transformers
+94,AI,LangChain,pip show langchain,ดูข้อมูลเวอร์ชัน LangChain
+95,AI,LlamaIndex,pip show llama-index,ดูข้อมูลเวอร์ชัน LlamaIndex
+96,AI,Gemini (GenAI),pip show google-generativeai,ดูข้อมูลเวอร์ชัน Google GenAI SDK
+97,AI,Anthropic,pip show anthropic,ดูข้อมูลเวอร์ชัน Anthropic SDK
+98,AI,ChromaDB,chroma --version,เช็คเวอร์ชัน Local Vector DB
+99,AI,Pinecone,pinecone --version,เช็คเวอร์ชัน Pinecone Vector DB CLI
+100,AI,Auto-GPT,python -m autogpt --version,เช็คเวอร์ชัน Auto-GPT Agent

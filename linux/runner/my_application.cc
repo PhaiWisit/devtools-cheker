@@ -25,6 +25,21 @@ static void my_application_activate(GApplication* application) {
   GtkWindow* window =
       GTK_WINDOW(gtk_application_window_new(GTK_APPLICATION(application)));
 
+  // Set window icon from bundled Flutter asset.
+  // In the Linux bundle layout, executable is at <bundle>/ and assets at
+  // <bundle>/data/flutter_assets/.
+  {
+    g_autofree gchar* exe_path = g_file_read_link("/proc/self/exe", nullptr);
+    g_autofree gchar* exe_dir = exe_path ? g_path_get_dirname(exe_path) : nullptr;
+    g_autofree gchar* icon_path = exe_dir
+        ? g_build_filename(exe_dir, "data", "flutter_assets", "assets", "app_icon.png", nullptr)
+        : nullptr;
+    g_autoptr(GError) icon_error = nullptr;
+    if (icon_path) {
+      gtk_window_set_icon_from_file(window, icon_path, &icon_error);
+    }
+  }
+
   // Use a header bar when running in GNOME as this is the common style used
   // by applications and is the setup most users will be using (e.g. Ubuntu
   // desktop).

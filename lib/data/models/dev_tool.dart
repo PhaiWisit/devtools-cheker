@@ -11,6 +11,7 @@ class DevTool {
     this.versionPattern,
     this.sizePathMac,
     this.sizePathWindows,
+    this.category,
     this.type = DevToolType.builtin,
   });
 
@@ -21,6 +22,7 @@ class DevTool {
   final String? versionPattern;
   final String? sizePathMac;
   final String? sizePathWindows;
+  final String? category;
   final DevToolType type;
 
   DevTool copyWith({
@@ -31,6 +33,7 @@ class DevTool {
     String? versionPattern,
     String? sizePathMac,
     String? sizePathWindows,
+    String? category,
     DevToolType? type,
   }) {
     return DevTool(
@@ -41,6 +44,7 @@ class DevTool {
       versionPattern: versionPattern ?? this.versionPattern,
       sizePathMac: sizePathMac ?? this.sizePathMac,
       sizePathWindows: sizePathWindows ?? this.sizePathWindows,
+      category: category ?? this.category,
       type: type ?? this.type,
     );
   }
@@ -54,6 +58,7 @@ class DevTool {
       'versionPattern': versionPattern,
       'sizePathMac': sizePathMac,
       'sizePathWindows': sizePathWindows,
+      'category': category,
       'type': type.name,
     };
   }
@@ -67,6 +72,7 @@ class DevTool {
       versionPattern: json['versionPattern'] as String?,
       sizePathMac: json['sizePathMac'] as String?,
       sizePathWindows: json['sizePathWindows'] as String?,
+      category: json['category'] as String?,
       type: (json['type'] as String?) == DevToolType.custom.name
           ? DevToolType.custom
           : DevToolType.builtin,

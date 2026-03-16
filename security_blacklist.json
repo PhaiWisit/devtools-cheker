@@ -1,0 +1,92 @@
+{
+    "dangerous_commands_registry": [
+      {
+        "os_target": ["macos", "linux"],
+        "commands": [
+          {
+            "command": "rm",
+            "critical_patterns": ["-rf /", "-rf ~", "-rf /*", "-rf $HOME"],
+            "description": "ลบไฟล์และโฟลเดอร์แบบถาวรในระดับ Root หรือ Home directory",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "sudo",
+            "critical_patterns": ["sudo "],
+            "description": "รันคำสั่งด้วยสิทธิ์ผู้ดูแลระบบสูงสุด (Root) ซึ่งข้ามการป้องกันของ OS",
+            "risk_level": "High"
+          },
+          {
+            "command": "dd",
+            "critical_patterns": ["if=", "of=/dev/disk", "of=/dev/sd"],
+            "description": "เขียนข้อมูลทับ Disk โดยตรง (Disk Destroyer) ทำให้ข้อมูลหายถาวร",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "chmod/chown",
+            "critical_patterns": ["777", "-R /", "root:wheel", "root:root"],
+            "description": "เปลี่ยนสิทธิ์หรือเจ้าของไฟล์ระบบ ทำให้ความปลอดภัยพังหรือเข้าถึงไฟล์ไม่ได้",
+            "risk_level": "High"
+          },
+          {
+            "command": "curl/wget execute",
+            "critical_patterns": ["| bash", "| sh", "| zsh", "| python"],
+            "description": "ดาวน์โหลด Script จากอินเทอร์เน็ตมารันทันทีโดยไม่ตรวจสอบ",
+            "risk_level": "High"
+          },
+          {
+            "command": "mkfs",
+            "critical_patterns": ["mkfs.", "/dev/"],
+            "description": "การ Format พาร์ทิชันหรือไดรฟ์ใหม่",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "fork_bomb",
+            "critical_patterns": [":(){ :|:& };:"],
+            "description": "สร้างโปรเซสไม่จำกัดจนเครื่องค้าง (Denial of Service)",
+            "risk_level": "Medium"
+          }
+        ]
+      },
+      {
+        "os_target": ["windows"],
+        "commands": [
+          {
+            "command": "rd / s / q",
+            "critical_patterns": ["C:\\", "C:/"],
+            "description": "ลบ Directory และไฟล์ย่อยทั้งหมดแบบเงียบ (Force Delete System Drive)",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "format",
+            "critical_patterns": ["format C:", "format /"],
+            "description": "สั่ง Format ไดรฟ์ระบบหรือไดรฟ์ข้อมูล",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "reg delete",
+            "critical_patterns": ["HKEY_LOCAL_MACHINE", "HKLM", "HKCU"],
+            "description": "ลบฐานข้อมูล Registry ซึ่งอาจทำให้ Windows บูตไม่ได้",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "powershell_download",
+            "critical_patterns": ["IEX", "Invoke-Expression", "DownloadString"],
+            "description": "PowerShell สั่งดาวน์โหลดโค้ดอันตรายจากเว็บมารันในเครื่อง",
+            "risk_level": "High"
+          },
+          {
+            "command": "vssadmin",
+            "critical_patterns": ["delete shadows"],
+            "description": "ลบไฟล์ Backup/Recovery (มักใช้โดย Ransomware)",
+            "risk_level": "Critical"
+          },
+          {
+            "command": "del",
+            "critical_patterns": ["/f /s /q", "C:\\Windows"],
+            "description": "ลบไฟล์ระบบแบบบังคับโดยไม่ผ่านถังขยะ",
+            "risk_level": "High"
+          }
+        ]
+      }
+    ]
+  }
